@@ -1,0 +1,13 @@
+# Poolparty configuration. Commit this file: its presence enables `pool exec` for the project.
+# Every setting: pool config reference
+
+project_id = "zmaid3xlgsfoklfj"
+
+# Commands on a builder see your build variables and these. Each user approves them once.
+# env = ["DATABASE_URL"]
+
+# Install what commands need. A builder executes run once as root with network, and again only if
+# one of the files changes.
+[setup]
+run = "./scripts/setup-linux.sh"
+files = ["scripts/setup-linux.sh", "rust-toolchain.toml"]
